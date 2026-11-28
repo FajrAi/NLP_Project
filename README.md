@@ -12,7 +12,7 @@ Comparison of TF-IDF + Logistic Regression and fine-tuned DistilBERT on short re
 3. The "Try it" section predicts new reviews without retraining.
 
 ## Pretrained model files
-To skip training, download the fine-tuned model: [<[PASTE YOUR DRIVE LINK HERE](https://drive.google.com/file/d/13Q3FKpHWaeMBw8DdPEtmKcQB5_813x0Q/view?usp=sharing)>](https://drive.google.com/file/d/13Q3FKpHWaeMBw8DdPEtmKcQB5_813x0Q/view?usp=sharing)
+To skip training, download the fine-tuned model: [<(https://drive.google.com/file/d/13Q3FKpHWaeMBw8DdPEtmKcQB5_813x0Q/view?usp=sharing)>](https://drive.google.com/file/d/13Q3FKpHWaeMBw8DdPEtmKcQB5_813x0Q/view?usp=sharing)
 Unzip it into focus on negation and modibefore running the "Try it" section.
 
 ## Packages
